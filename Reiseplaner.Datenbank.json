@@ -1,0 +1,192 @@
+{
+  "app": "travel-planner-pro",
+  "version": 1,
+  "exportedAt": "2026-12-12T12:00:00.000Z",
+  "data": {
+    "Reisen": [
+      {
+        "id": "a1111111-0000-4000-8000-000000000001",
+        "updatedAt": 1760000000000,
+        "updatedBy": "Beispiel",
+        "deleted": false,
+        "title": "Japan",
+        "description": "Rundreise im Herbst",
+        "startDate": "2027-10-03",
+        "endDate": "2027-10-17",
+        "budget": 4000,
+        "modBudget": true,
+        "modTravelers": true,
+        "modTips": true,
+        "modPacking": true,
+        "modSettlement": true
+      }
+    ],
+    "Mitreisende": [
+      {
+        "id": "b1",
+        "updatedAt": 1760000000000,
+        "updatedBy": "Beispiel",
+        "deleted": false,
+        "tripId": "a1111111-0000-4000-8000-000000000001",
+        "name": "Anna"
+      },
+      {
+        "id": "b2",
+        "updatedAt": 1760000000000,
+        "updatedBy": "Beispiel",
+        "deleted": false,
+        "tripId": "a1111111-0000-4000-8000-000000000001",
+        "name": "Max"
+      }
+    ],
+    "Stops": [
+      {
+        "id": "c1",
+        "updatedAt": 1760000000000,
+        "updatedBy": "Beispiel",
+        "deleted": false,
+        "tripId": "a1111111-0000-4000-8000-000000000001",
+        "city": "Tokio",
+        "country": "Japan",
+        "notes": "",
+        "arrival": "2027-10-04",
+        "departure": "2027-10-09"
+      },
+      {
+        "id": "c2",
+        "updatedAt": 1760000000000,
+        "updatedBy": "Beispiel",
+        "deleted": false,
+        "tripId": "a1111111-0000-4000-8000-000000000001",
+        "city": "Kyoto",
+        "country": "Japan",
+        "notes": "",
+        "arrival": "2027-10-09",
+        "departure": "2027-10-14"
+      }
+    ],
+    "Fluege": [
+      {
+        "id": "d1",
+        "updatedAt": 1760000000000,
+        "updatedBy": "Beispiel",
+        "deleted": false,
+        "tripId": "a1111111-0000-4000-8000-000000000001",
+        "flightNo": "LH716",
+        "airline": "Lufthansa",
+        "origin": "FRA",
+        "destination": "HND",
+        "departureAt": "2027-10-03T13:10",
+        "arrivalAt": "2027-10-04T08:30",
+        "price": 980,
+        "currency": "EUR",
+        "included": false
+      }
+    ],
+    "Hotels": [
+      {
+        "id": "e1",
+        "updatedAt": 1760000000000,
+        "updatedBy": "Beispiel",
+        "deleted": false,
+        "tripId": "a1111111-0000-4000-8000-000000000001",
+        "name": "Hotel Gracery",
+        "address": "Shinjuku",
+        "checkIn": "2027-10-04",
+        "checkOut": "2027-10-09",
+        "price": 75000,
+        "currency": "JPY",
+        "notes": ""
+      }
+    ],
+    "Aktivitaeten": [
+      {
+        "id": "f1",
+        "updatedAt": 1760000000000,
+        "updatedBy": "Beispiel",
+        "deleted": false,
+        "tripId": "a1111111-0000-4000-8000-000000000001",
+        "title": "Tsukiji Markt",
+        "date": "2027-10-05",
+        "time": "08:00",
+        "price": 40,
+        "currency": "EUR",
+        "rating": 5,
+        "status": "Geplant"
+      }
+    ],
+    "Ausgaben": [
+      {
+        "id": "g1",
+        "updatedAt": 1760000000000,
+        "updatedBy": "Beispiel",
+        "deleted": false,
+        "tripId": "a1111111-0000-4000-8000-000000000001",
+        "description": "Abendessen",
+        "category": "Restaurant",
+        "amount": 8000,
+        "currency": "JPY",
+        "rate": 160,
+        "amountBase": 50,
+        "paidById": "b1",
+        "date": "2027-10-05"
+      },
+      {
+        "id": "g2",
+        "updatedAt": 1760000000000,
+        "updatedBy": "Beispiel",
+        "deleted": false,
+        "tripId": "a1111111-0000-4000-8000-000000000001",
+        "description": "Mietwagen",
+        "category": "Mietwagen",
+        "amount": 120,
+        "currency": "EUR",
+        "rate": 1,
+        "amountBase": 120,
+        "paidById": "b2",
+        "date": "2027-10-10"
+      }
+    ],
+    "Packpunkte": [
+      {
+        "id": "h1",
+        "updatedAt": 1760000000000,
+        "updatedBy": "Beispiel",
+        "deleted": false,
+        "tripId": "a1111111-0000-4000-8000-000000000001",
+        "title": "Reisepass",
+        "category": "Dokumente",
+        "quantity": 1,
+        "checked": true
+      },
+      {
+        "id": "h2",
+        "updatedAt": 1760000000000,
+        "updatedBy": "Beispiel",
+        "deleted": false,
+        "tripId": "a1111111-0000-4000-8000-000000000001",
+        "title": "Reiseadapter",
+        "category": "Technik",
+        "quantity": 2,
+        "checked": false
+      }
+    ],
+    "Tipps": [
+      {
+        "id": "i1",
+        "updatedAt": 1760000000000,
+        "updatedBy": "Beispiel",
+        "deleted": false,
+        "tripId": "a1111111-0000-4000-8000-000000000001",
+        "title": "Suica-Karte",
+        "description": "Für ÖPNV in Tokio",
+        "category": "Transport",
+        "country": "Japan",
+        "city": "Tokio",
+        "usefulness": 5,
+        "favorite": true,
+        "tags": "ÖPNV"
+      }
+    ]
+  }
+}
